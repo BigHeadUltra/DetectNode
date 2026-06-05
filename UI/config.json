@@ -1,0 +1,52 @@
+{
+    "application": {
+        "name": "PointCloud Player",
+        "version": "1.0.0",
+        "language": "zh_CN"
+    },
+    "view": {
+        "background_color": [
+            1.0,
+            1.0,
+            1.0
+        ],
+        "show_coordinate_system": true,
+        "coordinate_system_size": 1.0,
+        "show_ground_grid": true,
+        "ground_grid_size": 50.0,
+        "grid_divisions": 20,
+        "default_fov": 60.0
+    },
+    "point_cloud": {
+        "default_point_size": 2.0,
+        "left_cloud_color": [
+            0.1,
+            0.1,
+            0.1
+        ],
+        "use_height_gradient": false,
+        "auto_downsample_threshold": 100000
+    },
+    "tracking": {
+        "show_uid_labels": true,
+        "label_font_size": 16,
+        "tracked_point_size": 3.0,
+        "show_trajectory_lines": true,
+        "trajectory_line_width": 2.0,
+        "color_scheme": "hsv"
+    },
+    "performance": {
+        "pcd_cache_size_mb": 500,
+        "max_accumulated_frames": 300,
+        "downsample_threshold": 100,
+        "target_fps": 30,
+        "worker_queue_size": 100
+    },
+    "behavior": {
+        "loop_playback": false,
+        "auto_load_last_directory": true,
+        "confirm_on_backward_seek": true,
+        "accumulate_on_seek_strategy": "disable",
+        "screenshot_shortcut": "Ctrl+S"
+    }
+}

@@ -1,0 +1,5 @@
+PyQt5>=5.15
+open3d>=0.13.0
+numpy
+natsort
+matplotlib
